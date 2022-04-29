@@ -8,7 +8,7 @@
 
 💞️ I’m looking to collaborate on ...
 
-📫 How to reach me ...
+📫 How to reach me ...  https://open.kakao.com/o/gIH6QXce
 
 
 ***
